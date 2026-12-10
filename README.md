@@ -97,3 +97,12 @@ Automated tests validate workflow JSON integrity, absence of leaked secrets, `st
 - Swap Google Sheets for **HubSpot, Pipedrive, Airtable, or Notion CRM**.
 - Route `sales`, `support`, and `billing` intents to separate Slack channels or account owners.
 - Add a **Slack Modal** to allow inline draft edits directly inside Slack before sending (already supported in the included local console).
+
+---
+
+## Related Portfolio Projects
+
+Part of **[AI Automation & Agent Engineering — Portfolio Demos](https://github.com/wruistar/ai-automation-agent-portfolio)**:
+- **A. Inquiry Triage & Approval Agent (n8n)** *(this repo)*
+- **B. [Support & Booking Agent](https://github.com/wruistar/support-booking-agent)** — FAQ-grounded Web Chat & Telegram receptionist with Basic-Auth Staff Ops dashboard
+- **C. [Invoice & Receipt Extraction Pipeline](https://github.com/wruistar/invoice-extraction)** — Vision LLM extraction with deterministic financial audit checks & HTML review dashboard
