@@ -1,0 +1,11 @@
+{
+  "note": "Customer reply recorded by the demo outbox (stands in for SMTP) after the reviewer clicked Approve.",
+  "email": {
+    "at": "2026-12-09T06:11:06+00:00",
+    "from": "hello@example.com",
+    "to": "daniel.carter@example.org",
+    "subject": "Re: URGENT: booking widget shows an error",
+    "text": "Hi Daniel,\n\nThank you for reaching out and letting us know about the issue with your booking widget. We understand how critical this is for your patients and are treating it as a high priority.\n\nOur technical team is reviewing the problem right away. To help us investigate faster, could you reply with any error messages or screenshots you are seeing? We will also give you a call as soon as possible to discuss the next steps and get this resolved.\n\nBest regards,\nThe Team",
+    "inquiry_id": "INQ-20261209061035-5CRF"
+  }
+}

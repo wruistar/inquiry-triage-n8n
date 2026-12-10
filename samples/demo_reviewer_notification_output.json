@@ -1,0 +1,24 @@
+{
+  "note": "Reviewer notification recorded by the demo outbox (stands in for Slack), classified by the real LLM. Approval links omitted (they contain a per-execution signature).",
+  "channel": "#inquiries",
+  "inquiry": {
+    "inquiry_id": "INQ-20261209061035-5CRF",
+    "received_at": "2026-12-09T06:10:35.591Z",
+    "source": "web_form",
+    "name": "Daniel Carter",
+    "email": "daniel.carter@example.org",
+    "company": "Northwind Dental",
+    "subject": "URGENT: booking widget shows an error",
+    "message": "Hello, since this morning the booking widget on our website shows an error and patients cannot book appointments. We need this fixed today. Please call me as soon as possible.",
+    "has_valid_email": true,
+    "intent": "support",
+    "urgency": "high",
+    "confidence": 0.98,
+    "language": "en",
+    "summary": "Northwind Dental reports an urgent booking widget outage preventing patients from scheduling appointments and requests an immediate callback.",
+    "draft_reply": "Hi Daniel,\n\nThank you for reaching out and letting us know about the issue with your booking widget. We understand how critical this is for your patients and are treating it as a high priority.\n\nOur technical team is reviewing the problem right away. To help us investigate faster, could you reply with any error messages or screenshots you are seeing? We will also give you a call as soon as possible to discuss the next steps and get this resolved.\n\nBest regards,\nThe Team",
+    "needs_human_review": false,
+    "review_notes": "",
+    "status": "pending_approval"
+  }
+}

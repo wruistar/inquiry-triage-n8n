@@ -1,0 +1,22 @@
+flowchart LR
+    subgraph Intake
+        F["Website Form<br/>(n8n Form Trigger)"]
+        E["Inbound Email<br/>(IMAP Trigger, optional)"]
+    end
+    F --> N["Normalize Inquiry<br/>one schema: name, email,<br/>company, subject, message"]
+    E --> N
+    N --> S["Settings<br/>LLM base URL, model,<br/>reply-from address"]
+    S --> L["LLM Classify & Draft<br/>OpenAI-compatible<br/>/chat/completions"]
+    L --> P["Parse & Validate<br/>intent, urgency, confidence,<br/>summary, draft reply<br/>(fallback if invalid)"]
+    P --> G["Log to Google Sheets<br/>status = pending_approval"]
+    G --> K["Slack: Review & Approve<br/>Send and Wait<br/>(Approve / Decline buttons)"]
+    K --> A{"Approved?"}
+    A -- "Yes, valid email" --> M["Send Approved Reply<br/>(SMTP e-mail to sender)"]
+    A -- "Declined / timeout /<br/>invalid email" --> X["Mark Not Sent"]
+    M --> U["Update Status<br/>in Google Sheets"]
+    X --> U
+
+    classDef human fill:#fff4d6,stroke:#d99a00,stroke-width:2px;
+    classDef ai fill:#e6f0ff,stroke:#3b6fd8;
+    class K human;
+    class L ai;

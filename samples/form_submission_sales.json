@@ -1,0 +1,9 @@
+{
+  "Full name": "Sarah Mitchell",
+  "Work email": "sarah.mitchell@example.com",
+  "Company": "Brightpath Logistics",
+  "Subject": "Quote for automating our order confirmations",
+  "Message": "Hi, we process about 300 orders a day and send confirmations manually. Could you give us a quote for an automation that sends confirmation emails and updates our spreadsheet? We'd like a demo next week.",
+  "submittedAt": "2026-12-09T17:05:00.000Z",
+  "formMode": "production"
+}

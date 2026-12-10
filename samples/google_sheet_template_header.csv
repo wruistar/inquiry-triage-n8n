@@ -1,0 +1,1 @@
+inquiry_id,received_at,source,name,email,company,subject,message,intent,urgency,confidence,summary,draft_reply,needs_human_review,review_notes,status,decision,decided_at
