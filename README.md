@@ -2,6 +2,8 @@
 
 **Turn chaotic inbound website forms and shared inboxes into prioritized, draft-ready Slack approvals—without ever risking an unapproved AI email reaching a customer.**
 
+https://github.com/user-attachments/assets/f1d1ac00-582c-4d78-972e-cb065536d9dc
+
 ![Architecture](docs/flow.png)
 
 | Deliverable | Details |
